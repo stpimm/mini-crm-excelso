@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-wise-canvas-soft text-wise-ink font-sans antialiased;
+  }
+}

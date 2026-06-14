@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+
+# Production / Build outputs
+dist/
+build/
+.tsbuildinfo
+
+# Temporary database files
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE configuration files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
